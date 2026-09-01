@@ -1,0 +1,10 @@
+treemix_manual_blue_m1_seed_rep1 seed=22388
+treemix_manual_blue_m1_seed_rep2 seed=12548
+treemix_manual_blue_m1_seed_rep3 seed=4593
+treemix_manual_blue_m1_seed_rep4 seed=24450
+treemix_manual_blue_m1_seed_rep5 seed=12892
+treemix_manual_blue_m1_seed_rep6 seed=23804
+treemix_manual_blue_m1_seed_rep7 seed=20007
+treemix_manual_blue_m1_seed_rep8 seed=20424
+treemix_manual_blue_m1_seed_rep9 seed=6161
+treemix_manual_blue_m1_seed_rep10 seed=16704
